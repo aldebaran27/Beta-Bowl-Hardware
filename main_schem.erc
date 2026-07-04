@@ -1,0 +1,20 @@
+EAGLE Version 4.16r2 Copyright (c) 1988-2006 CadSoft
+
+Electrical Rule Check for C:/Documents and Settings/Henry/Desktop/5770/PCB/eagle-win-eng-4.16r2/projects/BetaBowl/main_schem.sch at  4/07/2007 04:26:38p
+
+WARNING: Sheet 1/1: POWER Pin PLAYERS V+ connected to VDD
+WARNING: Sheet 1/1: POWER Pin PLAYERS GND connected to VSS
+WARNING: Sheet 1/1: POWER Pin PLAYERS GND- connected to VSS
+WARNING: Sheet 1/1: POWER Pin T1P1 VDD connected to N$35
+WARNING: Sheet 1/1: NC Pin T1P1 6 connected to ICD1
+WARNING: Sheet 1/1: POWER Pin TIMER 5 connected to VDD
+WARNING: Sheet 1/1: POWER Pin TIMER 6 connected to VSS
+WARNING: Sheet 1/1, Net N$18: wire overlaps pin at (6 0.4)
+WARNING: Sheet 1/1, Net N$18: wire overlaps pin at (5.9 0.4)
+WARNING: Sheet 1/1, Net N$18: wire overlaps pin at (6.2 0.4)
+WARNING: Sheet 1/1, Net N$18: wire overlaps pin at (6.1 0.4)
+
+No board loaded - consistency has not been checked
+
+    0 errors
+   11 warnings

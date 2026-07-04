@@ -1,0 +1,14 @@
+EAGLE Version 4.16r2 Copyright (c) 1988-2006 CadSoft
+
+Electrical Rule Check for C:/Documents and Settings/Henry/Desktop/5770/PCB/eagle-win-eng-4.16r2/projects/BetaBowl/timer_schem.sch at  2/27/2007 02:39:10a
+
+WARNING: Sheet 1/1: POWER Pin U$1 5 connected to VDD
+WARNING: Sheet 1/1: POWER Pin U$1 6 connected to VSS
+WARNING: Sheet 1/1: POWER Pin U$2 V+ connected to VDD
+WARNING: Sheet 1/1: POWER Pin U$2 GND connected to VSS
+WARNING: Sheet 1/1: POWER Pin U$2 GND- connected to VSS
+
+No board loaded - consistency has not been checked
+
+    0 errors
+    5 warnings

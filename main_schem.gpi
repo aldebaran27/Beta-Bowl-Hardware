@@ -1,0 +1,48 @@
+Photoplotter Info File: C:/Documents and Settings/Henry/Desktop/5770/PCB/eagle-win-eng-4.16r2/projects/BetaBowl/main_schem.gpi
+
+ Date              :  4/07/2007 04:10:35p
+ Plotfile          : C:/Documents and Settings/Henry/Desktop/5770/PCB/eagle-win-eng-4.16r2/projects/BetaBowl/main_schem.sts
+ Apertures         : generated: 
+ Device            : Gerber photoplotter with RS-274-X aperture generation
+
+Parameter settings:
+
+ Emulate Apertures : no
+ Emulate Thermal   : no
+ Emulate Annulus   : no
+ Tolerance Draw  + :  0.00 %
+ Tolerance Draw  - :  0.00 %
+ Tolerance Flash + :  0.00 %
+ Tolerance Flash - :  0.00 %
+ Rotate            : no
+ Mirror            : yes
+ Optimize          : yes
+ Auto fit          : yes
+ OffsetX           : 0inch
+ OffsetY           : 0inch
+
+Plotfile Info:
+
+ Coordinate Format : 2.4
+ Coordinate Units  : Inch
+ Data Mode         : Absolute
+ Zero Suppression  : None
+ End Of Block      : *
+
+Apertures used:
+
+ Code     Shape     Size                  used
+
+ D10      round     0.1340inch              22
+ D11      oval      0.1120inch x 0.0600inch    40
+ D12      round     0.0640inch               4
+ D13      round     0.1380inch               2
+ D14      octagon   0.0600inch              44
+ D15      round     0.0600inch               2
+ D16      oval      0.0600inch x 0.1120inch    28
+ D17      round     0.0630inch              62
+ D18      round     0.1360inch               2
+ D19      oval      0.1267inch x 0.0674inch    18
+ D20      oval      0.0674inch x 0.1267inch    12
+ D21      round     0.0480inch              33
+
